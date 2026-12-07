@@ -1,10 +1,4 @@
 <p align="center">
-<div align="center">
-
-![Status](https://img.shields.io/badge/STATUS-EM_DESENVOLVIMENTO-0D1117?style=for-the-badge&logo=githubactions&logoColor=A371F7)
-
-</div>
-
 
 <picture>
   <source
@@ -23,21 +17,32 @@
 
 <div align="center">
 
-##  Certificações 
+<details>
+<summary><strong>Certificações</strong></summary>
+
+<br>
+
 <p align="center">
-    <a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=897249339F3187264A94DBE8CA461499835BEBC07611521D0B7853950963179D">
-        <img src="https://images.credly.com/images/2db0e84e-e6ee-42d3-88ba-90b9a295c52c/OCI25FNDCFAV1_cached_image_20251128-32-owuepu.png"
-             alt="Oracle Certified Foundations Associate"
-             width="150">
-    </a>
-    <a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=2C81A5434886EED04228E251D5A10B6174573630C5749A5D24E82257A8339B3D">
-        <img src="./assets/OCI26AICFA1.png"
-             alt="Oracle Certified Foundations Associate - Oracle Cloud Infrastructure AI"
-             width="150">
-    </a>
+  <a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=897249339F3187264A94DBE8CA461499835BEBC07611521D0B7853950963179D">
+    <img src="https://images.credly.com/images/2db0e84e-e6ee-42d3-88ba-90b9a295c52c/OCI25FNDCFAV1_cached_image_20251128-32-owuepu.png"
+         alt="Oracle Certified Foundations Associate"
+         width="150">
+  </a>
+  <a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=2C81A5434886EED04228E251D5A10B6174573630C5749A5D24E82257A8339B3D">
+    <img src="./assets/OCI26AICFA1.png"
+         alt="Oracle Certified Foundations Associate - Oracle Cloud Infrastructure AI"
+         width="150">
+  </a>
 </p>
-  
-## Tecnologias
+
+</details>
+
+---
+
+<details>
+<summary><strong>Tecnologias</strong></summary>
+
+<br>
 
 <div align="center">
 
@@ -59,9 +64,14 @@
 
 </div>
 
-<div align="center">
-  
-## Inteligência Artificial
+</details>
+
+---
+
+<details>
+<summary><strong>Inteligência Artificial</strong></summary>
+
+<br>
 
 <div align="center">
 
@@ -71,9 +81,14 @@
 
 </div>
 
+</details>
+
 ---
 
-## Sistemas Operacionais
+<details>
+<summary><strong>Sistemas Operacionais</strong></summary>
+
+<br>
 
 <div align="center">
 
@@ -83,9 +98,14 @@
 
 </div>
 
+</details>
+
 ---
 
-## Mais Ferramentas
+<details>
+<summary><strong>Mais Ferramentas</strong></summary>
+
+<br>
 
 <div align="center">
 
@@ -111,9 +131,14 @@
 
 </div>
 
+</details>
+
 ---
 
-## Idiomas
+<details>
+<summary><strong>Idiomas</strong></summary>
+
+<br>
 
 <div align="center">
 
@@ -122,11 +147,9 @@
 
 </div>
 
-<p align="center"> 
-    <img src="https://komarev.com/ghpvc/?username=palmiery&color=blue" alt="Profile views" /> 
-</p>
+</details>
 
-<div align="center">
+---
 
 ## Estatísticas do GitHub
 
@@ -148,3 +171,7 @@
 ![Status](https://img.shields.io/badge/STATUS-EM_DESENVOLVIMENTO-0D1117?style=for-the-badge&logo=githubactions&logoColor=A371F7)
 
 </div>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=palmiery&color=blue" alt="Profile views" />
+</p>
