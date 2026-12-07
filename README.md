@@ -17,7 +17,21 @@
 
 <div align="center">
 
-<details>
+<div align="center">
+
+# Olá, eu sou o Renato
+
+**Desenvolvedor Full Stack**
+
+</div>
+
+<br>
+
+Desenvolvedor focado na construção de aplicações web escaláveis, APIs RESTful e soluções integradas à nuvem e inteligência artificial. Certificado em **Oracle Cloud Infrastructure (OCI & AI)**, com experiência prática em desenvolvimento back-end com **Java (Spring Boot)** e **Python (Django)**, front-end moderno com **Next.js** e bancos de dados relacionais.
+
+---
+
+<details open>
 <summary><strong>Certificações</strong></summary>
 
 <br>
@@ -39,7 +53,7 @@
 
 ---
 
-<details>
+<details open>
 <summary><strong>Tecnologias</strong></summary>
 
 <br>
@@ -168,22 +182,6 @@
 
 ---
 
-<details>
-<summary><strong>Idiomas</strong></summary>
-
-<br>
-
-<div align="center">
-
-![Português](https://img.shields.io/badge/Português_(BR)-Nativo-0D1117?style=for-the-badge&logo=googletranslate&logoColor=3FB950)
-![Inglês](https://img.shields.io/badge/Inglês_(EN)-Básico-0D1117?style=for-the-badge&logo=googletranslate&logoColor=58A6FF)
-
-</div>
-
-</details>
-
----
-
 ## Estatísticas do GitHub
 
 <p align="center">
@@ -199,11 +197,6 @@
   <img src="https://streak-stats.demolab.com/?user=palmiery&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
-<div align="center">
-
-![Status](https://img.shields.io/badge/STATUS-EM_DESENVOLVIMENTO-0D1117?style=for-the-badge&logo=githubactions&logoColor=A371F7)
-
-</div>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=palmiery&color=blue" alt="Profile views" />
